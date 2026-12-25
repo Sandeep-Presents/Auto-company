@@ -10,24 +10,24 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
-    "lucide-react": "^0.468.0",
-    "motion": "14.0.0",
-    "radix-ui": "^1.4.3",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
+    "lucide-react": "^1.94.0",
+    "motion": "15.0.3",
+    "radix-ui": "^1.9.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "sonner": "^2.0.8",
-    "tailwind-merge": "^3.3.1",
-    "framer-motion": "14.0.0",
-    "motion-dom": "14.0.0",
-    "motion-utils": "14.0.0"
+    "tailwind-merge": "^3.7.3",
+    "framer-motion": "15.0.3",
+    "motion-dom": "15.0.3",
+    "motion-utils": "15.0.0"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.1.0",
-    "@types/react": "^19.2.0",
+    "@tailwindcss/cli": "^4.3.5",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.2.0",
-    "esbuild": "^0.25.0",
-    "tailwindcss": "^4.1.0",
-    "typescript": "^5.9.0"
+    "esbuild": "^0.28.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
   },
   "packageManager": "pnpm@12.16.1",
   "engines": {
